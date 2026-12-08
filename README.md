@@ -8,7 +8,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title> Weird Wesbite</title>
+  </title> Weird Wesbite</title>
 
   <!-- Link an external CSS file -->
 
