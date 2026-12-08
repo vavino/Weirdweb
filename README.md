@@ -16,30 +16,37 @@
 
 </head>
 
-<body class="colorPageOne">
+<body class="colorPageThree">
 
  
 
  
 
-    <h1>CSS 01</h1> <!-- Title -->
+    <h1>CSS 03</h1> <!-- Title -->
 
-    <p>I like my new website with CSS styles! </p> <!-- paragraph -->
+    <p>We are on page three! </p> <!-- paragraph -->
 
-    <p> Page One </p>
+    <a href="index.html"> Page One </a> <!-- relative link to page two -->
 
-    <a href="pageTwo.html"> Page Two </a> <!-- relative link to page two -->
+    <a href="pageTwo.html"> Page Three </a>  <!-- relative link to page three -->
 
-    <a href="pageThree.html"> Page Three </a>  <!-- relative link to page three -->
+    <p> Page Three </p>
 
     <div class="box">  <!-- div with a class selector -->
 
-      <p> CSS is fun! </p>  <!-- paragraph -->
+    <p> CSS is awesome! </p>  <!-- paragraph -->
 
     </div>
 
-  <div><p>Hello from my page ONE!</p></div>
+  <div><p>Hello from my page Three!</p></div>
 
+    
+
+ 
+
+</body>
+
+</html>
     
 
  
