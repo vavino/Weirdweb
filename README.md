@@ -16,29 +16,29 @@
 
 </head>
 
-<body class="colorPageThree">
+<body class="colorPageTwo">
 
  
 
  
 
-    <h1>CSS 03</h1> <!-- Title -->
+    <h1>CSS 02</h1> <!-- Title -->
 
-    <p>We are on page three! </p> <!-- paragraph -->
+    <p>We are on page two! </p> <!-- paragraph -->
 
-    <a href="index.html"> Page One </a> <!-- relative link to page two -->
+  <a href="index.html"> Page One </a> <!-- relative link to page two -->
 
-    <a href="pageTwo.html"> Page Three </a>  <!-- relative link to page three -->
+    <p> Page Two </p>
 
-    <p> Page Three </p>
+    <a href="pageThree.html"> Page Three </a>  <!-- relative link to page three -->
 
     <div class="box">  <!-- div with a class selector -->
 
-    <p> CSS is awesome! </p>  <!-- paragraph -->
+      <p> Yay CSS! </p>  <!-- paragraph -->
 
     </div>
 
-  <div><p>Hello from my page Three!</p></div>
+  <div><p>Hello from my page TWO!</p></div>
 
     
 
@@ -47,10 +47,4 @@
 </body>
 
 </html>
-    
-
- 
-
-</body>
-
-</html>
+<audio controls> <source src="song.mp3" type="audio/mpeg" /> <source src="song.ogg" type="audio/ogg" /> Your browser does not support the audio element. </audio>
